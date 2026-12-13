@@ -1,0 +1,1 @@
+https://github.com/FJtmet/potential-succotash.wiki.git
